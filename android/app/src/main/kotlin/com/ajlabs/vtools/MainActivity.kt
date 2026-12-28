@@ -1,4 +1,4 @@
-package com.ajlabs.vtools_2
+package com.ajlabs.vtools
 
 import io.flutter.embedding.android.FlutterActivity
 
